@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-11-28T06:33:54Z",
+    "lastSyncedAt": "2026-11-28T19:36:46Z",
     "verifiedDate": "2026-11-28",
     "totalArticles": 12,
     "feeds": [
@@ -41,6 +41,30 @@
   },
   "articles": [
     {
+      "id": "news-opinion-zelda-ocarina-of-time-is-still-nintendo-",
+      "title": "Opinion: Zelda: Ocarina Of Time Is Still Nintendo's Best Credits Sequence",
+      "summary": "Credit where credit's due. Editor's note: It really should go without saying...so we're not going to say it. Common sense is your friend, as always. Like many people, I replayed the N64 Ocarina of Time before diving...",
+      "image": "https://images.nintendolife.com/30dda5634c006/small.jpg",
+      "publishedAt": "2026-11-28",
+      "verifiedAt": "2026-11-28",
+      "sourceName": "Nintendo Life",
+      "sourceUrl": "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence",
+      "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
+      "id": "news-talking-point-what-are-you-playing-this-weekend-",
+      "title": "Talking Point: What Are You Playing This Weekend? (28th November)",
+      "summary": "You brave enough? Hello chums, well done for making it through another week. It's been a bit of a quiet one here, overall. The biggest news was arguably the addition of a new GameCube game to the NSO library along...",
+      "image": "https://images.nintendolife.com/2672a4564a319/small.jpg",
+      "publishedAt": "2026-11-28",
+      "verifiedAt": "2026-11-28",
+      "sourceName": "Nintendo Life",
+      "sourceUrl": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-28th-november",
+      "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
       "id": "news-tomodachi-life-living-the-dream-soundtrack-added",
       "title": "Tomodachi Life: Living The Dream Soundtrack Added To Nintendo Music, Here's Every Song Included",
       "summary": "Living the dream. Nintendo has this week updated its Nintendo Music app with the Tomodachi Life: Living the Dream soundtrack. It adds 141 tracks and has a run time of 3 hours and 39 minutes. Toru Minegishi was the...",
@@ -50,30 +74,6 @@
       "sourceName": "Nintendo Life",
       "sourceUrl": "https://www.nintendolife.com/news/2026/11/tomodachi-life-living-the-dream-soundtrack-added-to-nintendo-music-heres-every-song-included",
       "category": "Consolas y plataformas",
-      "verificationType": "Medio especializado"
-    },
-    {
-      "id": "news-pok-mon-winds-waves-starter-pok-mon-plush-reveal",
-      "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed",
-      "summary": "Arriving in Japan next month. Pokémon Winds & Waves will introduce a new generation of Pokémon, and as usual, you can expect all sorts of merchandise to follow. Read the full article on nintendolife.com",
-      "image": "https://images.nintendolife.com/9ba5fff5f265a/small.jpg",
-      "publishedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
-      "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-starter-pokemon-plush-revealed",
-      "category": "Consolas y plataformas",
-      "verificationType": "Medio especializado"
-    },
-    {
-      "id": "news-splatoon-3-version-12-0-1-update-out-now-here-ar",
-      "title": "Splatoon 3 Version 12.0.1 Update Out Now, Here Are The Patch Notes",
-      "summary": "Includes a fix for Anarchy Battle. Last week, Nintendo released a major update for its team-based squid-shooter Splatoon 3 , bumping the game up to Version 12.0.0 . It included changes to multiplayer, weapons...",
-      "image": "https://images.nintendolife.com/44b2b1eff4f0d/small.jpg",
-      "publishedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
-      "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes",
-      "category": "Actualizaciones",
       "verificationType": "Medio especializado"
     },
     {
