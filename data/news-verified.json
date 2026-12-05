@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-05T06:19:46Z",
+    "lastSyncedAt": "2026-12-05T19:56:06Z",
     "verifiedDate": "2026-12-05",
     "totalArticles": 12,
     "feeds": [
@@ -41,39 +41,51 @@
   },
   "articles": [
     {
-      "id": "news-round-up-the-first-impressions-of-xenoblade-chro",
-      "title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
-      "summary": "Here's what the critics had to say. Xenoblade Chronicles 3 officially arrived on the Switch 2 this week, and this paid upgrade comes loaded with a new mythical hero, new mode, improved resolution and performance, and...",
-      "image": "https://images.nintendolife.com/39e81fca7318b/small.jpg",
+      "id": "news-poll-a-question-for-zelda-ocarina-of-time-newbie",
+      "title": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game",
+      "summary": "Did you realise? Today marks one month since the Ocarina remake arrived and took us back in time. Well, some of us, at least. For others, it's been an entirely new adventure. What an absolute treat! And it's to you...",
+      "image": "https://images.nintendolife.com/f213a2101791a/small.jpg",
       "publishedAt": "2026-12-05",
       "verifiedAt": "2026-12-05",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+      "sourceUrl": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
-      "id": "news-pok-mon-winds-waves-starter-pok-mon-plush-reveal",
-      "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
-      "summary": "Available now at Pokémon Centers in Japan. Pokémon Winds & Waves will introduce a new generation of Pokémon, and as usual, you can expect all sorts of merchandise to follow. With this in mind, The Pokémon Company has...",
-      "image": "https://images.nintendolife.com/9ba5fff5f265a/small.jpg",
+      "id": "news-talking-point-what-are-you-playing-this-weekend-",
+      "title": "Talking Point: What Are You Playing This Weekend? (5th December)",
+      "summary": "Train is beauty. As one Daniel Craig once so exhaustedly said, \"Ladies and gentlemen, the weekend\". It was a rather busy one in Nintendo Land this week, as we rejoiced at hearing Kirby and the World Beyond 's release...",
+      "image": "https://images.nintendolife.com/c05864c773e5e/small.jpg",
       "publishedAt": "2026-12-05",
       "verifiedAt": "2026-12-05",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
+      "sourceUrl": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
-      "id": "news-ubisoft-won-t-offer-rayman-origins-enhanced-edit",
-      "title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately",
-      "summary": "\"For now we wanted to make it only available to Retold\". Ubisoft revived Rayman this week with Rayman Legends Retold and it also came bundled with Rayman Origins: Enhanced Edition . If you were hoping to pick up a...",
-      "image": "https://images.nintendolife.com/4ce5d6910a27d/small.jpg",
+      "id": "news-psa-power-rangers-battle-for-the-grid-is-getting",
+      "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
+      "summary": "Its online services shut down later this month. After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital...",
+      "image": "https://images.nintendolife.com/9de88e194254e/small.jpg",
       "publishedAt": "2026-12-05",
       "verifiedAt": "2026-12-05",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately",
+      "sourceUrl": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
       "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
+      "id": "news-meet-leonida-man-the-worst-thing-to-happen-to-gt",
+      "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+      "summary": "Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the grossest, vilest, most low-down piece of human garbage the...",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261121192159.jpg?w=300",
+      "publishedAt": "2026-12-05",
+      "verifiedAt": "2026-12-05",
+      "sourceName": "GameSpot",
+      "sourceUrl": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
+      "category": "Últimas noticias",
       "verificationType": "Medio especializado"
     },
     {
@@ -169,18 +181,6 @@
       "verifiedAt": "2026-12-05",
       "sourceName": "GameSpot",
       "sourceUrl": "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
-      "category": "Últimas noticias",
-      "verificationType": "Medio especializado"
-    },
-    {
-      "id": "news-marvel-s-wolverine-s-new-permadeath-mode-is-a-pa",
-      "title": "Marvel’s Wolverine’s New Permadeath Mode Is A Particularly Cruel Joke",
-      "summary": "A new update is out for Marvel's Wolverine , and it brings sizable changes to Insomniac's take on the not-so-merry mutant. Overall, players can expect a new suit, Nightmare Trials, combat updates, quality-of-life...",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/06/Wolverine_2b5e53.jpg?w=300",
-      "publishedAt": "2026-12-04",
-      "verifiedAt": "2026-12-05",
-      "sourceName": "GameSpot",
-      "sourceUrl": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
       "category": "Últimas noticias",
       "verificationType": "Medio especializado"
     }
