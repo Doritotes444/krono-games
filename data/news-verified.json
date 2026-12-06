@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-06T06:03:44Z",
+    "lastSyncedAt": "2026-12-06T19:55:39Z",
     "verifiedDate": "2026-12-06",
     "totalArticles": 12,
     "feeds": [
@@ -41,38 +41,38 @@
   },
   "articles": [
     {
-      "id": "news-mouse-p-i-for-hire-unveils-the-invincible-trio-d",
-      "title": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
-      "summary": "\"Jack Pepper and his war buddies return\". A lot of developers have decided to tease announcements in the lead up to certain end-of-year events and celebrations, and the latest one comes from the Mouse: P.I. For Hire...",
-      "image": "https://images.nintendolife.com/2b11b4f6c67cd/small.jpg",
+      "id": "news-feature-the-proustian-pleasures-of-video-game-re",
+      "title": "Feature: The Proustian Pleasures Of Video Game Remakes",
+      "summary": "Remembrance of Games Past. The remake of Zelda: Ocarina of Time is a fantastic game whether you’ve played the original or not, but if you did experience the N64 version, back in the day, the remake has some secret...",
+      "image": "https://images.nintendolife.com/2a0d5fa9604c9/small.jpg",
       "publishedAt": "2026-12-06",
       "verifiedAt": "2026-12-06",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
-      "category": "DLC y expansiones",
-      "verificationType": "Medio especializado"
-    },
-    {
-      "id": "news-round-up-the-reviews-for-dragon-quest-monsters-t",
-      "title": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In",
-      "summary": "Here's what the critics think. It's been an incredibly busy start to December and to add to this, Square Enix this week released Dragon Quest Monsters: The Withered World . Read the full article on nintendolife.com",
-      "image": "https://images.nintendolife.com/2991eb0c5ab9c/small.jpg",
-      "publishedAt": "2026-12-06",
-      "verifiedAt": "2026-12-06",
-      "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in",
+      "sourceUrl": "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
-      "id": "news-poll-a-question-for-zelda-ocarina-of-time-newbie",
-      "title": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game",
-      "summary": "Did you realise? Today marks one month since the Ocarina remake arrived and took us back in time. Well, some of us, at least. For others, it's been an entirely new adventure. What an absolute treat! And it's to you...",
-      "image": "https://images.nintendolife.com/f213a2101791a/small.jpg",
-      "publishedAt": "2026-12-05",
+      "id": "news-poll-which-999-nine-hours-nine-persons-nine-door",
+      "title": "Poll: Which 999: Nine Hours, Nine Persons, Nine Doors Box Art Is The Best?",
+      "summary": "By the Nine! Welcome, folks, to another edition of Box Art Brawl ! Last time, we looked at Kirby: Canvas Curse for the DS, with North America and Europe teaming up to take on Japan. The western design won easily,...",
+      "image": "https://images.nintendolife.com/8cbc6da5de7bd/small.jpg",
+      "publishedAt": "2026-12-06",
       "verifiedAt": "2026-12-06",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
+      "sourceUrl": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best",
+      "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
+      "id": "news-resident-evil-veronica-teased-for-the-game-award",
+      "title": "Resident Evil Veronica Teased For The Game Awards",
+      "summary": "Take a trip to Rockfort Island. The Game Awards is almost here, and in the leadup to the annual show, there have been multiple teasers about what to expect. Read the full article on nintendolife.com",
+      "image": "https://images.nintendolife.com/53d8ea95f5e2f/small.jpg",
+      "publishedAt": "2026-12-06",
+      "verifiedAt": "2026-12-06",
+      "sourceName": "Nintendo Life",
+      "sourceUrl": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
