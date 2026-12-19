@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-19T04:04:03Z",
+    "lastSyncedAt": "2026-12-19T16:36:27Z",
     "verifiedDate": "2026-12-19",
     "totalArticles": 12,
     "feeds": [
@@ -53,27 +53,51 @@
       "verificationType": "Oficial"
     },
     {
-      "id": "news-psa-call-of-duty-modern-warfare-4-free-trial-now",
-      "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
-      "summary": "Try campaign, multiplayer and DMZ. If you haven't already tried out Call of Duty: Modern Warfare 4 on the Switch 2, Activision has now launched a free trial period from now until 21st December 2026 . During this...",
-      "image": "https://images.nintendolife.com/1f45c53d85278/small.jpg",
+      "id": "news-feature-a-public-apology-to-rex-from-xenoblade-c",
+      "title": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
+      "summary": "He showed me a thing or three. If you’ve played Xenoblade Chronicles 2 , you probably remember its most famous scene. During a crucial moment in Chapter 7, Nia opens up to Rex, revealing herself to be a Flesh Eater,...",
+      "image": "https://images.nintendolife.com/2ba719da55124/small.jpg",
       "publishedAt": "2026-12-19",
       "verifiedAt": "2026-12-19",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-      "category": "Ofertas verificadas",
+      "sourceUrl": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
+      "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
-      "id": "news-final-fantasy-40th-anniversary-uniqlo-range-offi",
-      "title": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
-      "summary": "Celebrating 40 years of adventure. The legendary JRPG series Final Fantasy is celebrating its 40th anniversary this week, and to celebrate this, Japanese clothing maker Uniqlo has revealed a new themed collection....",
-      "image": "https://images.nintendolife.com/553aa57813f09/small.jpg",
+      "id": "news-runescape-dragonwilds-switch-2-performance-updat",
+      "title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+      "summary": "Update 1.1.1 arrives next month. RuneScape developer Jagex launched its new open-world survival game RuneScape: Dragonwilds on the Switch 2 in September, and while it wasn't exactly where the team wanted it to be at...",
+      "image": "https://images.nintendolife.com/a98d30a2e4b91/small.jpg",
       "publishedAt": "2026-12-19",
       "verifiedAt": "2026-12-19",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
+      "sourceUrl": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "category": "Actualizaciones",
+      "verificationType": "Medio especializado"
+    },
+    {
+      "id": "news-guide-best-nintendo-switch-1-2-party-games",
+      "title": "Guide: Best Nintendo Switch 1 & 2 Party Games",
+      "summary": "Maximum fun, minimum fuss. Since the festive season is here and we're sure many of you are preparing to party with friends and family, we've updated our Best Switch 1 & Party Games list with a few of the newer...",
+      "image": "https://images.nintendolife.com/9246d6fc44604/small.jpg",
+      "publishedAt": "2026-12-19",
+      "verifiedAt": "2026-12-19",
+      "sourceName": "Nintendo Life",
+      "sourceUrl": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
       "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
+      "id": "news-new-halo-movie-and-warcraft-tv-series-announced-",
+      "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+      "summary": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the Call of Duty movie , and Skydance also...",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Halo.jpg?w=300",
+      "publishedAt": "2026-12-19",
+      "verifiedAt": "2026-12-19",
+      "sourceName": "GameSpot",
+      "sourceUrl": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
+      "category": "Últimas noticias",
       "verificationType": "Medio especializado"
     },
     {
@@ -137,18 +161,6 @@
       "verificationType": "Oficial"
     },
     {
-      "id": "news-peak-welcomes-smoother-switch-2-gameplay-in-new-",
-      "title": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
-      "summary": "Steady climbing. Aggro Crab and Landfall's delightful co-op climber, Peak , has just been updated on Switch 2, and it includes a welcome feature for smoother gameplay. The ver. 3.2.0 patch is now available, complete...",
-      "image": "https://images.nintendolife.com/d4aeec5501c14/small.jpg",
-      "publishedAt": "2026-12-18",
-      "verifiedAt": "2026-12-19",
-      "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
-      "category": "Actualizaciones",
-      "verificationType": "Medio especializado"
-    },
-    {
       "id": "news-spligate-dev-teases-new-games-after-last-project",
       "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
       "summary": "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears. In a statement , the studio said it is currently prototyping multiple games in...",
@@ -170,18 +182,6 @@
       "sourceName": "GameSpot",
       "sourceUrl": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
       "category": "Ofertas verificadas",
-      "verificationType": "Medio especializado"
-    },
-    {
-      "id": "news-gta-6-players-are-getting-very-serious-about-the",
-      "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-      "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're...",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=300",
-      "publishedAt": "2026-12-18",
-      "verifiedAt": "2026-12-19",
-      "sourceName": "GameSpot",
-      "sourceUrl": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-      "category": "Últimas noticias",
       "verificationType": "Medio especializado"
     }
   ]
