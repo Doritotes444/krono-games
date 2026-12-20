@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-20T03:51:38Z",
+    "lastSyncedAt": "2026-12-20T16:54:53Z",
     "verifiedDate": "2026-12-20",
     "totalArticles": 12,
     "feeds": [
@@ -41,6 +41,42 @@
   },
   "articles": [
     {
+      "id": "news-opinion-2026-convinced-me-real-time-day-night-cy",
+      "title": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
+      "summary": "Timey whiney. In an unlikely twist for me, I spent most of my Switch 2 time this year in life sims. It's a genre that I've never really been all that deep on in the past, but if any games were going to do it, a...",
+      "image": "https://images.nintendolife.com/9e4416066b58b/small.jpg",
+      "publishedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
+      "sourceName": "Nintendo Life",
+      "sourceUrl": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
+      "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
+      "id": "news-guide-here-are-50-switch-eshop-games-under-10-to",
+      "title": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
+      "summary": "Discounted until 2027. As you (hopefully) put your feet up and relax over the holidays, we'd wager you'll be playing a video game or two - possibly one gifted by Santa or a beloved member of the family. These could...",
+      "image": "https://images.nintendolife.com/c5f615cebc594/small.jpg",
+      "publishedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
+      "sourceName": "Nintendo Life",
+      "sourceUrl": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
+      "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
+      "id": "news-poll-which-mega-man-5-box-art-is-the-best",
+      "title": "Poll: Which Mega Man 5 Box Art Is The Best?",
+      "summary": "5 alive. Hello chums, and welcome back to another edition of Box Art Brawl ! Last week, we looked at the Wii title Red Steel 2 in a classic three-way brawl. It was a close one too: Europe just about managed to seize...",
+      "image": "https://images.nintendolife.com/2e5bd6cc89c78/small.jpg",
+      "publishedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
+      "sourceName": "Nintendo Life",
+      "sourceUrl": "https://www.nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best",
+      "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
       "id": "news-expanding-the-worlds-of-halo-and-warcraft-with-s",
       "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
       "summary": "Today, we’re excited to share that we’re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a...",
@@ -51,42 +87,6 @@
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
       "category": "Consolas y plataformas",
       "verificationType": "Oficial"
-    },
-    {
-      "id": "news-feature-a-public-apology-to-rex-from-xenoblade-c",
-      "title": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
-      "summary": "He showed me a thing or three. If you’ve played Xenoblade Chronicles 2 , you probably remember its most famous scene. During a crucial moment in Chapter 7, Nia opens up to Rex, revealing herself to be a Flesh Eater,...",
-      "image": "https://images.nintendolife.com/2ba719da55124/small.jpg",
-      "publishedAt": "2026-12-19",
-      "verifiedAt": "2026-12-20",
-      "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
-      "category": "Consolas y plataformas",
-      "verificationType": "Medio especializado"
-    },
-    {
-      "id": "news-runescape-dragonwilds-switch-2-performance-updat",
-      "title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
-      "summary": "Update 1.1.1 arrives next month. RuneScape developer Jagex launched its new open-world survival game RuneScape: Dragonwilds on the Switch 2 in September, and while it wasn't exactly where the team wanted it to be at...",
-      "image": "https://images.nintendolife.com/a98d30a2e4b91/small.jpg",
-      "publishedAt": "2026-12-19",
-      "verifiedAt": "2026-12-20",
-      "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
-      "category": "Actualizaciones",
-      "verificationType": "Medio especializado"
-    },
-    {
-      "id": "news-guide-best-nintendo-switch-1-2-party-games",
-      "title": "Guide: Best Nintendo Switch 1 & 2 Party Games",
-      "summary": "Maximum fun, minimum fuss. Since the festive season is here and we're sure many of you are preparing to party with friends and family, we've updated our Best Switch 1 & Party Games list with a few of the newer...",
-      "image": "https://images.nintendolife.com/9246d6fc44604/small.jpg",
-      "publishedAt": "2026-12-19",
-      "verifiedAt": "2026-12-20",
-      "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
-      "category": "Consolas y plataformas",
-      "verificationType": "Medio especializado"
     },
     {
       "id": "news-new-halo-movie-and-warcraft-tv-series-announced-",
