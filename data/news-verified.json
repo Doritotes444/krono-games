@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-25T04:51:46Z",
+    "lastSyncedAt": "2026-12-25T18:23:38Z",
     "verifiedDate": "2026-12-25",
     "totalArticles": 12,
     "feeds": [
@@ -41,6 +41,42 @@
   },
   "articles": [
     {
+      "id": "news-review-schro-dinger-s-call-switch-2-a-thrillingl",
+      "title": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
+      "summary": "\"Oh, you can't help that,\" said the Cat: \"We're all mad here.\". Schrödinger's Call launched on the Switch 1 eShop in May 2026 and October on Switch 2 . We weren't able to review it at the time, but as part of our...",
+      "image": "https://images.nintendolife.com/12f59f1486538/small.jpg",
+      "publishedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
+      "sourceName": "Nintendo Life",
+      "sourceUrl": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+      "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
+      "id": "news-feature-jingle-all-the-wii-remembering-the-year-",
+      "title": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
+      "summary": "A Christmas Miiracle. We've all seen that video of the excited child on Christmas morning opening a present and screaming, \"It's a Nintendo 64!!!\" For Christmas 2007, I had dreams of being the very same. The Nintendo...",
+      "image": "https://images.nintendolife.com/371fc8bfb6c13/small.jpg",
+      "publishedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
+      "sourceName": "Nintendo Life",
+      "sourceUrl": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
+      "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
+      "id": "news-mailbox-key-card-clamour-christmas-oomph-knuckle",
+      "title": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+      "summary": "Issue #43 - December 2026. Ho ho ho, welcome, one and all! Everyone here at Nintendo Life hopes you're having a wonderful day and spending the holiday with friends, family, and great video games. Read the full...",
+      "image": "https://images.nintendolife.com/51971274f0395/small.jpg",
+      "publishedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
+      "sourceName": "Nintendo Life",
+      "sourceUrl": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+      "category": "Consolas y plataformas",
+      "verificationType": "Medio especializado"
+    },
+    {
       "id": "news-mysterious-mages-join-starward-and-nanoha-exgv-c",
       "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
       "summary": "Summary The collaboration kicks off today. The producer shares the story behind the collaboration.. Fan-favorite characters get brand-new outfits. What sparks will fly when mages from another world arrive in Starward...",
@@ -51,42 +87,6 @@
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/",
       "category": "Consolas y plataformas",
       "verificationType": "Oficial"
-    },
-    {
-      "id": "news-feature-the-dark-horse-of-2026-how-a-horror-farm",
-      "title": "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY",
-      "summary": "Sure as eggs is eggs. *knock knock knock knock* It’s midnight once again in Village in the Shade , and I wake from my light slumber. What awaits me on this moonlit night, I wonder? Read the full article on...",
-      "image": "https://images.nintendolife.com/42613948ad005/small.jpg",
-      "publishedAt": "2026-12-24",
-      "verifiedAt": "2026-12-25",
-      "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty",
-      "category": "Consolas y plataformas",
-      "verificationType": "Medio especializado"
-    },
-    {
-      "id": "news-japanese-charts-nintendo-s-dominance-holds-as-th",
-      "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
-      "summary": "Rhythm Heaven Groove is back on top. Famitsu has published the latest boxed charts for Japan, and with Professor Layton and The New World of Steam sliding down the top ten, Rhythm Heaven Groove has returned to pole...",
-      "image": "https://images.nintendolife.com/d0d5f411c62a2/small.jpg",
-      "publishedAt": "2026-12-24",
-      "verifiedAt": "2026-12-25",
-      "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
-      "category": "Consolas y plataformas",
-      "verificationType": "Medio especializado"
-    },
-    {
-      "id": "news-new-tomb-raider-gameplay-gets-mixed-response-but",
-      "title": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
-      "summary": "Like the old days? A new gameplay video for Tomb Raider: Legacy of Atlantis has been getting mixed reception from viewers ahead of the game's expected release on 12th February 2027 . Hosted by Game Informer , the...",
-      "image": "https://images.nintendolife.com/e918631adbcdf/small.jpg",
-      "publishedAt": "2026-12-24",
-      "verifiedAt": "2026-12-25",
-      "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
-      "category": "Consolas y plataformas",
-      "verificationType": "Medio especializado"
     },
     {
       "id": "news-inside-echoes-of-spencer-with-resident-evil-requ",
