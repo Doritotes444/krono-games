@@ -1,13 +1,13 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-26T04:48:07Z",
+    "lastSyncedAt": "2026-12-26T17:24:10Z",
     "verifiedDate": "2026-12-26",
-    "totalArticles": 9,
+    "totalArticles": 12,
     "feeds": [
       {
         "source": "PlayStation.Blog Oficial",
-        "status": "error: The read operation timed out",
-        "count": 0
+        "status": "ok",
+        "count": 3
       },
       {
         "source": "Xbox Wire Oficial",
@@ -41,38 +41,38 @@
   },
   "articles": [
     {
-      "id": "news-review-schro-dinger-s-call-switch-2-a-thrillingl",
-      "title": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
-      "summary": "\"Oh, you can't help that,\" said the Cat: \"We're all mad here.\". Schrödinger's Call launched on the Switch 1 eShop in May 2026 and October on Switch 2 . We weren't able to review it at the time, but as part of our...",
-      "image": "https://images.nintendolife.com/12f59f1486538/small.jpg",
-      "publishedAt": "2026-12-25",
+      "id": "news-feature-nintendo-life-s-alternative-game-awards-",
+      "title": "Feature: Nintendo Life's Alternative Game Awards 2026",
+      "summary": "Odds and nods. It's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026. We've slimmed things down this year, so if you're stuffed to the brim with mince pies and assorted...",
+      "image": "https://images.nintendolife.com/5394b86b5c843/small.jpg",
+      "publishedAt": "2026-12-26",
       "verifiedAt": "2026-12-26",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+      "sourceUrl": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
-      "id": "news-feature-jingle-all-the-wii-remembering-the-year-",
-      "title": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
-      "summary": "A Christmas Miiracle. We've all seen that video of the excited child on Christmas morning opening a present and screaming, \"It's a Nintendo 64!!!\" For Christmas 2007, I had dreams of being the very same. The Nintendo...",
-      "image": "https://images.nintendolife.com/371fc8bfb6c13/small.jpg",
-      "publishedAt": "2026-12-25",
+      "id": "news-guide-pok-mon-pokopia-delibird-s-gift-swap-event",
+      "title": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To New Year's Party",
+      "summary": "A two-part limited-time event for the Holiday season. The Delibird's Gift Swap event runs from 11th December 2026 to 10th January 202 7 , bringing some festive flare to Pokopia. And it's a two-parter. Just like...",
+      "image": "https://images.nintendolife.com/dc2745e1b0a27/small.jpg",
+      "publishedAt": "2026-12-26",
       "verifiedAt": "2026-12-26",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
+      "sourceUrl": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
-      "id": "news-mailbox-key-card-clamour-christmas-oomph-knuckle",
-      "title": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
-      "summary": "Issue #43 - December 2026. Ho ho ho, welcome, one and all! Everyone here at Nintendo Life hopes you're having a wonderful day and spending the holiday with friends, family, and great video games. Read the full...",
-      "image": "https://images.nintendolife.com/51971274f0395/small.jpg",
-      "publishedAt": "2026-12-25",
+      "id": "news-feature-the-bittersweet-business-of-recalling-po",
+      "title": "Feature: The Bittersweet Business Of Recalling Pokémania",
+      "summary": "Trying to find Pallet Town. 2026 marked three decades of Pocket Monsters. To cap off our Pokémon 30th anniversary coverage for the year, Nile takes us back to the very beginning... When I think back to growing up...",
+      "image": "https://images.nintendolife.com/80bd8242ea231/small.jpg",
+      "publishedAt": "2026-12-26",
       "verifiedAt": "2026-12-26",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+      "sourceUrl": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
@@ -86,6 +86,30 @@
       "sourceName": "Xbox Wire Oficial",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/",
       "category": "Consolas y plataformas",
+      "verificationType": "Oficial"
+    },
+    {
+      "id": "news-inside-echoes-of-spencer-with-resident-evil-requ",
+      "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
+      "summary": "Hi everyone! I’m Karim Chaoui, Senior Manager, Brand Marketing at Capcom. I recently sat down with Masato Kumazawa, producer of Resident Evil Requiem, to discuss the upcoming story DLC, spotlighting our new...",
+      "image": "https://live.staticflickr.com/65535/55722384702_77ea064be7_4k.jpg",
+      "publishedAt": "2026-12-23",
+      "verifiedAt": "2026-12-26",
+      "sourceName": "PlayStation.Blog Oficial",
+      "sourceUrl": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+      "category": "Anuncios oficiales",
+      "verificationType": "Oficial"
+    },
+    {
+      "id": "news-10-playstation-ps-plus-classics-added-in-2026-wo",
+      "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
+      "summary": "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026’s inclusions have only added to that growing number. As we shuffle towards the end of the year, it’s the...",
+      "image": "assets/images/hero_editorial.webp",
+      "publishedAt": "2026-12-22",
+      "verifiedAt": "2026-12-26",
+      "sourceName": "PlayStation.Blog Oficial",
+      "sourceUrl": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
+      "category": "Anuncios oficiales",
       "verificationType": "Oficial"
     },
     {
@@ -123,6 +147,18 @@
       "sourceUrl": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
       "category": "Últimas noticias",
       "verificationType": "Medio especializado"
+    },
+    {
+      "id": "news-tagah-joins-avatar-legends-the-fighting-game-on-",
+      "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+      "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5! Play Video Meet Tagah Tagah makes his fighting game debut after his big-screen introduction...",
+      "image": "https://i.ytimg.com/vi/fO9nLtc4ej8/hqdefault.jpg",
+      "publishedAt": "2026-12-21",
+      "verifiedAt": "2026-12-26",
+      "sourceName": "PlayStation.Blog Oficial",
+      "sourceUrl": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+      "category": "Anuncios oficiales",
+      "verificationType": "Oficial"
     },
     {
       "id": "news-bioshock-creator-was-asked-about-things-he-d-fix",
