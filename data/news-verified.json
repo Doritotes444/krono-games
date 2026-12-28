@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-28T04:58:40Z",
+    "lastSyncedAt": "2026-12-28T22:01:05Z",
     "verifiedDate": "2026-12-28",
     "totalArticles": 12,
     "feeds": [
@@ -41,38 +41,62 @@
   },
   "articles": [
     {
-      "id": "news-star-wars-knights-of-the-old-republic-remake-dev",
-      "title": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect",
-      "summary": "It's already been discussed \"internally\". Although BioWare recently closed its doors, its legendary RPG STAR WARS: Knights of the Old Republic will be returning in the future as a remake. Saber Interactive is...",
-      "image": "https://images.nintendolife.com/62be12cb40db6/small.jpg",
+      "id": "news-how-modern-indie-games-are-channeling-the-origin",
+      "title": "How modern indie games are channeling the original PlayStation era",
+      "summary": "When PlayStation first emerged on the entertainment landscape, video game visuals were changed forever. And sure, we’ve come a long way since the 1990s, but since then we’ve seen a resurgence of that era’s chunky...",
+      "image": "https://live.staticflickr.com/65535/55698801208_ee1dec724e_4k.jpg",
+      "publishedAt": "2026-12-28",
+      "verifiedAt": "2026-12-28",
+      "sourceName": "PlayStation.Blog Oficial",
+      "sourceUrl": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
+      "category": "Anuncios oficiales",
+      "verificationType": "Oficial"
+    },
+    {
+      "id": "news-the-elder-scrolls-a-legacy-of-innovation",
+      "title": "The Elder Scrolls: A Legacy of Innovation",
+      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here . A ship arriving at the docks at Seyda Neen. A cell in the Imperial Prison....",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TES-Arena_Screens_1280x720_05B-85e547f7cbe39c430bd3-1024x576.jpg",
+      "publishedAt": "2026-12-28",
+      "verifiedAt": "2026-12-28",
+      "sourceName": "Xbox Wire Oficial",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
+      "category": "Consolas y plataformas",
+      "verificationType": "Oficial"
+    },
+    {
+      "id": "news-feature-the-best-hidden-gems-underrated-switch-1",
+      "title": "Feature: The Best Hidden Gems & Underrated Switch 1 & 2 Games Of 2026",
+      "summary": "Just below the surface. The sheer number of games releasing in 2026 made it harder than ever to keep up with the good stuff, even if you only play a specific type of game. With so much quality, even games that might...",
+      "image": "https://images.nintendolife.com/01ee3b917f751/small.jpg",
       "publishedAt": "2026-12-28",
       "verifiedAt": "2026-12-28",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
+      "sourceUrl": "https://www.nintendolife.com/features/the-best-hidden-gems-and-underrated-switch-1-and-2-games-of-2026",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
-      "id": "news-sonic-racing-crossworlds-year-two-might-be-getti",
-      "title": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
-      "summary": "Who else would you like to see join the race? Sonic Racing: CrossWorlds is now in its second season of DLC, and while Sega has already given fans a rough idea of what to expect in terms of free and paid content, it...",
-      "image": "https://images.nintendolife.com/f18447185addc/small.jpg",
+      "id": "news-talking-point-our-2027-nintendo-and-switch-2-pre",
+      "title": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions",
+      "summary": "Our hopes for 2027 and the games we're most excited to play. Remember when we were gearing up for our first full year with the Switch 2? That was a whole 12 months ago. A lot has happened in 2026, and it was a...",
+      "image": "https://images.nintendolife.com/8b58f8647998a/small.jpg",
       "publishedAt": "2026-12-28",
       "verifiedAt": "2026-12-28",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
-      "category": "Ofertas verificadas",
+      "sourceUrl": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
+      "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
-      "id": "news-atlus-to-celebrate-35-years-of-shin-megami-tense",
-      "title": "Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027",
-      "summary": "\"We hope to make 2027 a year of celebration\". More anniversary celebrations are on the way in 2027, and next year in October, the developer Atlus will celebrate the 35th anniversary of its JRPG series, Shin Megami...",
-      "image": "https://images.nintendolife.com/5afe5256dec87/small.jpg",
+      "id": "news-switch-2-game-publisher-pm-studios-says-it-s-con",
+      "title": "Switch 2 Game Publisher PM Studios Says It's Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards",
+      "summary": "\"I thought it was really important that we did it right\". Game-Key Card releases have become standard practice for many publishers and developers working with the Switch 2, but not everyone is on board. Read the full...",
+      "image": "https://images.nintendolife.com/131b623bc0bb4/small.jpg",
       "publishedAt": "2026-12-28",
       "verifiedAt": "2026-12-28",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
+      "sourceUrl": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
@@ -125,18 +149,6 @@
       "verificationType": "Oficial"
     },
     {
-      "id": "news-simple-tools-impossible-creations",
-      "title": "Simple Tools, Impossible Creations",
-      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here . Many XBOX games allow you to create within them. Building maps, inventing...",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Minecraft-Option-A-8fb5f8a273d1b3782627-1024x438.jpg",
-      "publishedAt": "2026-12-22",
-      "verifiedAt": "2026-12-28",
-      "sourceName": "Xbox Wire Oficial",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
-      "category": "Consolas y plataformas",
-      "verificationType": "Oficial"
-    },
-    {
       "id": "news-the-legend-of-zelda-movie-direct-trailer-and-all",
       "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
       "summary": "While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming The Legend of Zelda movie . This is the first live-action Nintendo adaptation since...",
@@ -147,18 +159,6 @@
       "sourceUrl": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
       "category": "Últimas noticias",
       "verificationType": "Medio especializado"
-    },
-    {
-      "id": "news-tagah-joins-avatar-legends-the-fighting-game-on-",
-      "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
-      "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5! Play Video Meet Tagah Tagah makes his fighting game debut after his big-screen introduction...",
-      "image": "https://i.ytimg.com/vi/fO9nLtc4ej8/hqdefault.jpg",
-      "publishedAt": "2026-12-21",
-      "verifiedAt": "2026-12-28",
-      "sourceName": "PlayStation.Blog Oficial",
-      "sourceUrl": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
-      "category": "Anuncios oficiales",
-      "verificationType": "Oficial"
     },
     {
       "id": "news-bioshock-creator-was-asked-about-things-he-d-fix",
