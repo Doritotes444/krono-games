@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-29T06:05:55Z",
+    "lastSyncedAt": "2026-12-29T19:40:00Z",
     "verifiedDate": "2026-12-29",
     "totalArticles": 12,
     "feeds": [
@@ -41,39 +41,63 @@
   },
   "articles": [
     {
-      "id": "news-final-fantasy-tactics-ivalice-chronicles-team-to",
-      "title": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
-      "summary": "\"Please look forward to it!\". We heard earlier this year how the Final Fantasy Tactics: The Ivalice Chronicles team was considering future game updates for the tactical RPG, and it seems 2027 will be the big year...",
-      "image": "https://images.nintendolife.com/af18023b04130/small.jpg",
+      "id": "news-introducing-the-lunar-new-year-special-edition-c",
+      "title": "Introducing the Lunar New Year Special Edition Controller",
+      "summary": "The Breaker Series started with three. Now it’s time to meet the fourth and final member of the lineup: the XBOX Wireless Controller – Lunar New Year Special Edition. To celebrate Lunar New Year in red and gold, this...",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Breaker-Series-Image-b7333c61ca19ab4c9dc5-1024x576.jpg",
+      "publishedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "sourceName": "Xbox Wire Oficial",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+      "category": "Consolas y plataformas",
+      "verificationType": "Oficial"
+    },
+    {
+      "id": "news-behind-closed-doors-the-unique-personalities-of-",
+      "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
+      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine . You can see the original article, and so much more, right here . Every studio is unique – from the people who make them up, to their...",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Rare-fcd25dc81f87f9e7b9c6-1024x576.jpg",
+      "publishedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "sourceName": "Xbox Wire Oficial",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
+      "category": "Consolas y plataformas",
+      "verificationType": "Oficial"
+    },
+    {
+      "id": "news-feature-love-thy-timburr-or-how-i-learned-to-lov",
+      "title": "Feature: Love Thy Timburr, Or How I Learned To Love All Pokémon In Pokopia",
+      "summary": "From Conkledurr to Pawmo. You can probably judge a person by asking what their favourite Pokémon are. I could wax lyrical about Dragapult's cute chunky tail, or how Salazzle dazzled when she first crawled onto the...",
+      "image": "https://images.nintendolife.com/aaf07a6d49e03/small.jpg",
       "publishedAt": "2026-12-29",
       "verifiedAt": "2026-12-29",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+      "sourceUrl": "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
-      "id": "news-nintendo-reveals-japan-s-most-downloaded-switch-",
-      "title": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
-      "summary": "Pokémon Pokopia takes out the top spot! As we approach the end of 2026, Nintendo has officially revealed the most-downloaded Switch 2 games of the year in Japan. At the top of the eShop charts we've got the relaxing...",
-      "image": "https://images.nintendolife.com/4e25f426968e1/small.jpg",
+      "id": "news-video-here-are-mai-s-top-5-switch-2-games-of-202",
+      "title": "Video: Here Are Mai's Top 5 Switch 2 Games Of 2026",
+      "summary": "A Mai-vellous year. The end of the year is here, and you know what that means? We're sharing our favourites of 2026. Alongside our overall Nintendo Life list, the lovely video folks like to carve out some time and...",
+      "image": "https://images.nintendolife.com/2aec27a16cc23/small.jpg",
       "publishedAt": "2026-12-29",
       "verifiedAt": "2026-12-29",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+      "sourceUrl": "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
       "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
-      "id": "news-dragon-ball-fighterz-continues-the-fight-in-2027",
-      "title": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
-      "summary": "\"Coming soon\". Towards the end of 2025, Bandai Namco shocked fighting game fans when it announced Dragon Ball FighterZ would be adding another character to the roster. Goku (SS4, DAIMA) ended up joining the battle in...",
-      "image": "https://images.nintendolife.com/0a37dc1e72fde/small.jpg",
+      "id": "news-uk-charts-switch-sports-resort-ocarina-of-time-t",
+      "title": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
+      "summary": "Behind GTA 6 and EA Sports FC. The UK Charts covering the Christmas week are here, and it's pretty similar to last week. The top two games remain the same as last week — Grand Theft Auto VI is going to be here for a...",
+      "image": "https://images.nintendolife.com/366e1af44a5c4/small.jpg",
       "publishedAt": "2026-12-29",
       "verifiedAt": "2026-12-29",
       "sourceName": "Nintendo Life",
-      "sourceUrl": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
-      "category": "Actualizaciones",
+      "sourceUrl": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
+      "category": "Consolas y plataformas",
       "verificationType": "Medio especializado"
     },
     {
@@ -101,18 +125,6 @@
       "verificationType": "Oficial"
     },
     {
-      "id": "news-mysterious-mages-join-starward-and-nanoha-exgv-c",
-      "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
-      "summary": "Summary The collaboration kicks off today. The producer shares the story behind the collaboration.. Fan-favorite characters get brand-new outfits. What sparks will fly when mages from another world arrive in Starward...",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/02-4ffaf222dbaf81a95cdf.jpg",
-      "publishedAt": "2026-12-24",
-      "verifiedAt": "2026-12-29",
-      "sourceName": "Xbox Wire Oficial",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/",
-      "category": "Consolas y plataformas",
-      "verificationType": "Oficial"
-    },
-    {
       "id": "news-inside-echoes-of-spencer-with-resident-evil-requ",
       "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
       "summary": "Hi everyone! I’m Karim Chaoui, Senior Manager, Brand Marketing at Capcom. I recently sat down with Masato Kumazawa, producer of Resident Evil Requiem, to discuss the upcoming story DLC, spotlighting our new...",
@@ -134,18 +146,6 @@
       "sourceName": "PlayStation.Blog Oficial",
       "sourceUrl": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
       "category": "Anuncios oficiales",
-      "verificationType": "Oficial"
-    },
-    {
-      "id": "news-cast-n-chill-is-a-fishing-game-in-no-hurry-out-n",
-      "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
-      "summary": "Summary Splashing on to XBOX Series X|S today. A peaceful fishing experience designed around relaxation. Share a relaxed day in local co-op or chill in idle mode. Between endless notifications, busy schedules and the...",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/CastnChill-TheFork-HD-638407da5f2352a571a7.jpg",
-      "publishedAt": "2026-12-22",
-      "verifiedAt": "2026-12-29",
-      "sourceName": "Xbox Wire Oficial",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
-      "category": "Lanzamientos",
       "verificationType": "Oficial"
     },
     {
